@@ -1,3 +1,7 @@
+## 0.3.2
+
+* Maintenance release.
+
 ## 0.3.1
 
 * Repository moved to https://github.com/hegdev2026/play_permission_setup.
