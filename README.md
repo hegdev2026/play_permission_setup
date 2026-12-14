@@ -1167,7 +1167,7 @@ change the API. Every change is listed in [CHANGELOG.md](CHANGELOG.md).
 
 Please include: the output of `flutter doctor -v`, the platform and OS version, your `play_permission_setup` and
 `permission_handler` versions, the output of `dart run play_permission_setup scan`, and the smallest code that reproduces
-the problem. Issues: <https://github.com/subshegde/play_permission_setup/issues>.
+the problem. Issues: <https://github.com/hegdev2026/play_permission_setup/issues>.
 
 ### Contributing
 
@@ -1189,9 +1189,9 @@ security policy.
 
 ### Contributors
 
-[![subshegde](https://github.com/subshegde.png?size=64&v=4)](https://github.com/subshegde)
+[![hegdev2026](https://github.com/hegdev2026.png?size=64&v=4)](https://github.com/hegdev2026)
 
-[**subshegde**](https://github.com/subshegde) · Subrahmanya S Hegde
+[**hegdev2026**](https://github.com/hegdev2026) · Subrahmanya S Hegde
 
 Want to be listed here? Open a pull request, see [Contributing](#contributing) above.
 

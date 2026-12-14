@@ -1,3 +1,7 @@
+## 0.3.1
+
+* Repository moved to https://github.com/hegdev2026/play_permission_setup.
+
 ## 0.3.0
 
 * **Step-by-step wizard.** Pass `wizard: true` to `PermissionSetupPage` for one permission per screen with *Next*,
